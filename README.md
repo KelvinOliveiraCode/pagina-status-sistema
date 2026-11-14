@@ -14,7 +14,7 @@ Protótipo funcional com dados de exemplo; testes passando (3 suítes: incidents
 
 ## Funcionalidades
 
-- **Agregação de status** (`logic/status.ts`): `worstStatus` — o pior estado (`operacional` < `degradado` < `indisponível`) vira o estado geral.
+- **Agregação de status** (`logic/status.ts`): `worstStatus`, o pior estado (`operacional` < `degradado` < `indisponível`) vira o estado geral.
 - **Serviços** (`components/ServicesList.tsx`, `ServiceCard.tsx`): cartão por serviço com badge de estado (`StatusBadge`).
 - **Incidentes** (`IncidentsList.tsx`, `IncidentCard.tsx`): lista de incidentes com descrição.
 - **Histórico** (`HistoryTable.tsx`): tabela de disponibilidade passada.
@@ -41,7 +41,7 @@ flowchart LR
 
 ## Estrutura do repositório
 
-```
+```text
 pagina-status-sistema/
 ├── src/
 │   ├── logic/status.ts        # agregação de estado
@@ -79,7 +79,7 @@ npm test
 ## Decisões técnicas e trade-offs
 
 - **Lógica pura separada** (`logic/status.ts`): testável sem renderização.
-- **Dados estáticos em `src/data`**: sem backend; trocar por uma API é substituir os imports.
+- Dados estáticos em `src/data`: sem backend; trocar por uma API é substituir os imports.
 
 ## Limitações conhecidas e roadmap
 
@@ -92,4 +92,4 @@ Projeto individual de Kelvin Oliveira, construído com agentes de IA orquestrado
 
 ## Licença e autor
 
-MIT — Copyright (c) 2026 Kelvin Oliveira. Autor: [Kelvin Oliveira](https://github.com/KelvinOliveiraCode) · [Portfólio](https://kelvinoliveiracode.github.io/portfolio/)
+MIT. Copyright (c) 2026 Kelvin Oliveira. Autor: [Kelvin Oliveira](https://github.com/KelvinOliveiraCode) · [Portfólio](https://kelvinoliveiracode.github.io/portfolio/)

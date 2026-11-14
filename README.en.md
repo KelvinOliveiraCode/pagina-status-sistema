@@ -14,7 +14,7 @@ A working prototype with sample data; tests passing (3 suites: incidents, servic
 
 ## Features
 
-- **Status aggregation** (`logic/status.ts`): `worstStatus` — the worst state (`operacional` < `degradado` < `indisponível`) becomes the overall state.
+- **Status aggregation** (`logic/status.ts`): `worstStatus`, the worst state (`operacional` < `degradado` < `indisponível`) becomes the overall state.
 - **Services** (`components/ServicesList.tsx`, `ServiceCard.tsx`): a card per service with a state badge (`StatusBadge`).
 - **Incidents** (`IncidentsList.tsx`, `IncidentCard.tsx`): an incident list with descriptions.
 - **History** (`HistoryTable.tsx`): a past-availability table.
@@ -41,7 +41,7 @@ flowchart LR
 
 ## Repository layout
 
-```
+```text
 pagina-status-sistema/
 ├── src/
 │   ├── logic/status.ts        # state aggregation
@@ -79,7 +79,7 @@ npm test
 ## Technical decisions and trade-offs
 
 - **Pure logic separated** (`logic/status.ts`): testable without rendering.
-- **Static data in `src/data`**: no backend; swapping in an API is just replacing the imports.
+- Static data in `src/data`: no backend; swapping in an API is just replacing the imports.
 
 ## Known limitations and roadmap
 
@@ -92,4 +92,4 @@ An individual project by Kelvin Oliveira, built with orchestrated AI agents and 
 
 ## License and author
 
-MIT — Copyright (c) 2026 Kelvin Oliveira. Author: [Kelvin Oliveira](https://github.com/KelvinOliveiraCode) · [Portfolio](https://kelvinoliveiracode.github.io/portfolio/)
+MIT. Copyright (c) 2026 Kelvin Oliveira. Author: [Kelvin Oliveira](https://github.com/KelvinOliveiraCode) · [Portfolio](https://kelvinoliveiracode.github.io/portfolio/)
